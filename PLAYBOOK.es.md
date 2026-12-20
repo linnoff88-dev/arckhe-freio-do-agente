@@ -45,7 +45,7 @@ bancada/
 ```bash
 mkdir freio-ensaio
 cd freio-ensaio
-git clone https://github.com/inematds/freio-do-agente kit
+git clone https://github.com/linnoff88-dev/arckhe-freio-do-agente kit
 cd kit
 python3 -m freio --help
 ```

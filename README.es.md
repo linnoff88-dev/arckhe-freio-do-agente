@@ -1,6 +1,6 @@
 # Freio do Agente
 
-[![Freio do Agente](guia/assets/banner-es.jpg)](https://inematds.github.io/freio-do-agente/guia/es/)
+[![Freio do Agente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,15 +8,15 @@
 
 Pones una pausa entre tu mano y el próximo clic del agente. El kit reúne un monitor del mouse y el teclado, un filtro de ventanas y un procedimiento para elegir la automatización. Conecta estas piezas al agente que ya usas. Empieza en un entorno de prueba con Linux y X11.
 
-[Guía y ruta de aprendizaje](https://inematds.github.io/freio-do-agente/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Código y pruebas](freio/)
+[Guía y ruta de aprendizaje](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Código y pruebas](freio/)
 
 Las tres perspectivas están disponibles. La guía presenta la ruta de aprendizaje, el playbook muestra la implementación y este repositorio contiene el kit.
 
-🎬 Video en producción para los canales de INEMA.
+🎬 Video en producción para los canales de ARCKHÉ AI.
 
 ## Empieza por la demostración
 
-La [guía](https://inematds.github.io/freio-do-agente/guia/es/#jeitos) tiene tres escenas que puedes explorar sin instalar el kit. Para usarlo con un agente, descarga el código de este repositorio y ejecuta primero las pruebas locales. El kit es abierto, gratuito y no requiere claves de API.
+La [guía](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/es/#jeitos) tiene tres escenas que puedes explorar sin instalar el kit. Para usarlo con un agente, descarga el código de este repositorio y ejecuta primero las pruebas locales. El kit es abierto, gratuito y no requiere claves de API.
 
 > Lee el README y el playbook. Cuando te dé mi aprobación, descarga el kit en una carpeta de prueba y ejecuta la suite sin tocar mi escritorio. Muéstrame en qué pasos mi agente consultaría el freno. Espera mi aprobación antes de monitorear mi entorno o cambiar la configuración.
 
@@ -45,7 +45,7 @@ El freno es cooperativo. Cada integración debe consultar el estado antes de rea
 
 | Paso | Quién lo hace | Cómo verificarlo |
 |---|---|---|
-| 1. Descarga el kit y entra en su carpeta | Tú | `git clone https://github.com/inematds/freio-do-agente && cd freio-do-agente` |
+| 1. Descarga el kit y entra en su carpeta | Tú | `git clone https://github.com/linnoff88-dev/arckhe-freio-do-agente && cd freio-do-agente` |
 | 2. Ejecuta las pruebas sin capturar el escritorio | Python | `python3 -m unittest discover -v` → 25 pruebas, OK |
 | 3. Reproduce la medición con una pantalla aislada | Python + Xvfb | `python3 bancada/latencia_xvfb.py --amostras 20` → latencia y doble pulsación de Esc confirmadas |
 | 4. Consulta una ruta de ejemplo | Python | `python3 -m freio.escada exemplos/rotas.json ler-relatorio` → CLI, con la API indisponible para ese fin por falta de autorización |

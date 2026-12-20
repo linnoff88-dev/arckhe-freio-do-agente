@@ -1,6 +1,6 @@
 # Freio do Agente
 
-[![Freio do Agente](guia/assets/banner.jpg)](https://inematds.github.io/freio-do-agente/guia/)
+[![Freio do Agente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,15 +8,15 @@
 
 Você põe uma pausa entre a sua mão e o próximo clique do agente. O kit reúne um vigia de mouse e teclado, um filtro de janelas e um roteiro de escolha da automação. Você liga essas peças ao agente que já usa. Comece em um ambiente de teste com Linux e X11.
 
-[Guia e trilha](https://inematds.github.io/freio-do-agente/guia/) · [Construir do zero](PLAYBOOK.md) · [Código e testes](freio/)
+[Guia e trilha](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/) · [Construir do zero](PLAYBOOK.md) · [Código e testes](freio/)
 
 As três visões estão disponíveis. O guia traz a trilha, o playbook mostra a implementação e este repositório traz o kit.
 
-🎬 Vídeo: em produção para os canais INEMA.
+🎬 Vídeo: em produção para os canais ARCKHÉ AI.
 
 ## Comece pela demonstração
 
-O [guia](https://inematds.github.io/freio-do-agente/guia/#jeitos) tem três cenas que você pode explorar sem instalar o kit. Para usar em um agente, baixe o código deste repositório e primeiro rode os testes locais. O kit é aberto, gratuito e dispensa chaves de API.
+O [guia](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/#jeitos) tem três cenas que você pode explorar sem instalar o kit. Para usar em um agente, baixe o código deste repositório e primeiro rode os testes locais. O kit é aberto, gratuito e dispensa chaves de API.
 
 > Leia o README e o playbook. Com meu sim, baixe o kit em uma pasta de teste e rode a suíte sem tocar no meu desktop. Mostre onde os passos do meu agente consultariam o freio. Aguarde meu sim antes de monitorar meu ambiente ou mudar a configuração.
 
@@ -45,7 +45,7 @@ O freio é cooperativo. Cada integração precisa consultar o estado antes de a�
 
 | Passo | Quem faz | Como conferir |
 |---|---|---|
-| 1. Baixe e entre no kit | Você | `git clone https://github.com/inematds/freio-do-agente && cd freio-do-agente` |
+| 1. Baixe e entre no kit | Você | `git clone https://github.com/linnoff88-dev/arckhe-freio-do-agente && cd freio-do-agente` |
 | 2. Rode os testes sem capturar o desktop | Python | `python3 -m unittest discover -v` → 25 testes, OK |
 | 3. Reproduza a medição com uma tela isolada | Python + Xvfb | `python3 bancada/latencia_xvfb.py --amostras 20` → latência e Esc duplo confirmados |
 | 4. Consulte uma rota de exemplo | Python | `python3 -m freio.escada exemplos/rotas.json ler-relatorio` → CLI, com API indisponível para a finalidade por falta de autorização |

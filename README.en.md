@@ -1,6 +1,6 @@
 # Freio do Agente
 
-[![Freio do Agente](guia/assets/banner-en.jpg)](https://inematds.github.io/freio-do-agente/guia/en/)
+[![Freio do Agente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,15 +8,15 @@
 
 Put a pause between your input and the agent’s next click. The kit includes a mouse and keyboard watcher, a window filter, and a way to choose an automation route. You connect these pieces to the agent you already use. Start in a Linux test environment running X11.
 
-[Guide and roadmap](https://inematds.github.io/freio-do-agente/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Code and tests](freio/)
+[Guide and roadmap](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Code and tests](freio/)
 
 All three views are available. The guide lays out the roadmap, the playbook walks through the implementation, and this repository contains the kit.
 
-🎬 A video is in production for the INEMA channels.
+🎬 A video is in production for the ARCKHÉ AI channels.
 
 ## Start with the demo
 
-The [guide](https://inematds.github.io/freio-do-agente/guia/en/#jeitos) has three scenes you can explore without installing the kit. To use the kit with an agent, download the code from this repository and run the local tests first. The kit is open source and free, with no API keys required.
+The [guide](https://linnoff88-dev.github.io/arckhe-freio-do-agente/guia/en/#jeitos) has three scenes you can explore without installing the kit. To use the kit with an agent, download the code from this repository and run the local tests first. The kit is open source and free, with no API keys required.
 
 > Read the README and the playbook. Once I give you the go-ahead, download the kit into a test folder and run the suite without touching my desktop. Show me where my agent would check the brake before taking a step. Wait for my go-ahead before monitoring my environment or changing the configuration.
 
@@ -45,7 +45,7 @@ The brake is cooperative. Each integration must check the state before taking ac
 
 | Step | Who does it | How to verify |
 |---|---|---|
-| 1. Clone the kit and enter its directory | You | `git clone https://github.com/inematds/freio-do-agente && cd freio-do-agente` |
+| 1. Clone the kit and enter its directory | You | `git clone https://github.com/linnoff88-dev/arckhe-freio-do-agente && cd freio-do-agente` |
 | 2. Run the tests without capturing the desktop | Python | `python3 -m unittest discover -v` → 25 tests, OK |
 | 3. Reproduce the benchmark on an isolated display | Python + Xvfb | `python3 bancada/latencia_xvfb.py --amostras 20` → latency measured and double Esc verified |
 | 4. Look up an example route | Python | `python3 -m freio.escada exemplos/rotas.json ler-relatorio` → CLI because the API lacks authorization for this purpose |
